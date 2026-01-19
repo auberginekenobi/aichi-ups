@@ -1,0 +1,9 @@
+**.DS_Store
+**.ipynb_checkpoints
+data/
+figures/
+notes/
+scratch
+rnaseq/results
+methylation_classifier
+
