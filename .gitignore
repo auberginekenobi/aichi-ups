@@ -1,8 +1,12 @@
 **.DS_Store
 **.ipynb_checkpoints
+**out/
+**/results/
+
 data/
 figures/
 notes/
+archive/
 scratch
 rnaseq/results
 methylation_classifier

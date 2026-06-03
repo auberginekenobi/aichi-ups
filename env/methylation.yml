@@ -1,0 +1,33 @@
+name: methylation
+
+channels:
+  - conda-forge
+  - bioconda
+  - r
+
+dependencies:
+# Data science
+  - r-matrixstats
+  - r-umap
+# Methylation
+  - bioconductor-minfi
+  - bioconductor-sesame 
+#  - bioconductor-conumee # conumee not maintained and conumee2 not available on bioconductor
+  - bioconductor-minfidata
+  - bioconductor-illuminahumanmethylationepicv2manifest
+  - bioconductor-illuminahumanmethylationepicv2anno.20a1.hg38
+#  - bioconductor-sva
+# Jupyter dependencies
+  - jupyter_client
+  - r-irkernel
+# Misc
+  - r-tictoc
+  
+# Install this environment from file using
+# CONDA_SUBDIR=osx-64 conda env create -f methylation.yml
+
+# Link this env to jupyter using
+# NAME=methylation; conda activate $NAME; Rscript -e "IRkernel::installspec(name = '${NAME}', displayname = '${NAME}')"; conda deactivate
+
+# Use osx-64 for all other package installations:
+# conda config --env --set subdir osx-64
