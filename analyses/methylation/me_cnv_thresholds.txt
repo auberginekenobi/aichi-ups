@@ -1,0 +1,4 @@
+sample	homdel	del	gain	amp
+PDXSAR010			0.2	
+SAR009			0.2	
+SAR007			0.2	
