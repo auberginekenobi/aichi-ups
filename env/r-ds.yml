@@ -1,4 +1,4 @@
-name: test
+name: r-ds
 
 dependencies:
   - r-tidyverse # includes r-readxl, r-dplyr, r-stringr ...
