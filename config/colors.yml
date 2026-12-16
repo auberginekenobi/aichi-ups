@@ -1,0 +1,48 @@
+# Figure colors: palette -> data label -> hex color.
+# Load with get_palette() from src/plotting.R.
+# Labels like yes/no/on/off/NA (any case) must also be quoted, or YAML may read them as booleans or nulls.
+
+# DKFZ sarcoma methylation classifier, tumor type (class).
+methyl_class:
+  UPS/MFS/LS_PL/RMS_PL: "#D2691E"  # chocolate
+  CTRL_BONE:            "#FFFFF0"  # ivory
+  CTRL_MUS:             "#FFE4E1"  # mistyrose
+  HS:                   "#4682B4"  # steelblue
+  MPNST:                "#00FFFF"  # cyan
+  NC:                   "#999999" # gray60
+  DDLS:                 "#2E8B57"  # seagreen
+
+# DKFZ sarcoma methylation classifier, subtype (subclass).
+methyl_subclass:
+  UPS:       "#EEAD0E"  # darkgoldenrod2
+  MFS:       "#B22222"  # firebrick
+  CTRL_BONE: "#FFFFF0"  # ivory
+  CTRL_MUS:  "#FFE4E1"  # mistyrose
+  HS_A:      "#4682B4"  # steelblue
+  MPNST:     "#00FFFF"  # cyan
+  NC:        "#999999" # gray60
+  DDLS:      "#2E8B57"  # seagreen
+
+# Pathology diagnosis. UPS and MFS match methyl_subclass.
+histology:
+  "NA": "#BEBEBE"  # grey
+  UPS:  "#EEAD0E"  # darkgoldenrod2
+  MFS:  "#B22222"  # firebrick
+
+sex:
+  "NA": "#BEBEBE"  # grey
+  M:    "#b0c4de" # lightsteelblue, formerly "#333333"  # gray20
+  F:    "#ffc0cb" # pink, formerly "#E5E5E5"  # gray90
+
+# Copy number calls
+cnv:
+  HOMDEL: "#000000"  # black
+  DEL:    "#0000FF"  # blue
+  GAIN:   "#00FF00"  # green (CSS "lime")
+  AMP:    "#FF0000"  # red
+  bg:     "#BEBEBE"  # grey
+
+data_availability:
+  "NA": "#4D4D4D"  # gray30
+  "LQ": "#999999" # gray60
+  "avail.": "#E5E5E5" # gray90
