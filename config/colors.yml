@@ -9,8 +9,8 @@ methyl_class:
   CTRL_MUS:             "#FFE4E1"  # mistyrose
   HS:                   "#4682B4"  # steelblue
   MPNST:                "#00FFFF"  # cyan
-  NC:                   "#999999" # gray60
-  DDLS:                 "#2E8B57"  # seagreen
+  NC:                   "#999999"  # gray60
+  DDLS:                 "#00CD00"  # green3
 
 # DKFZ sarcoma methylation classifier, subtype (subclass).
 methyl_subclass:
@@ -21,13 +21,14 @@ methyl_subclass:
   HS_A:      "#4682B4"  # steelblue
   MPNST:     "#00FFFF"  # cyan
   NC:        "#999999" # gray60
-  DDLS:      "#2E8B57"  # seagreen
+  DDLS:      "#00CD00"  # green3
 
 # Pathology diagnosis. UPS and MFS match methyl_subclass.
-histology:
+histopathology:
   "NA": "#BEBEBE"  # grey
   UPS:  "#EEAD0E"  # darkgoldenrod2
   MFS:  "#B22222"  # firebrick
+  LMS:  "#BA55D3"  # mediumorchid
 
 sex:
   "NA": "#BEBEBE"  # grey
